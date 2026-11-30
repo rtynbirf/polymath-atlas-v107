@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/polymath-atlas-v107"><img src="banner.png" width="100%" alt="polymath-atlas-v107 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/polymath-atlas-v107@main/repo-muse.svg" width="100%" alt="Муза polymath-atlas-v107: мастерская CELESTIAL CHART, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 60 | 7 | 78 | 2026-11-28 | 1 |
+| 65 | 10 | 92 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# polymath-atlas-v107
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/polymath-atlas-v107"><img src="banner.png" width="100%" alt="polymath-atlas-v107 — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # polymath-atlas-v107
 
